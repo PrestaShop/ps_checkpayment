@@ -48,7 +48,7 @@
 </ul>
 
 <p>{l s='An email has been sent to you with this information.' d='Modules.Checkpayment.Shop'}</p>
-<p><strong>{l s='Your order will be sent as soon as we receive your payment.' d='Modules.Checkpayment.Shop'}</strong></p>
+<p><strong>{l s='Your order will be processed as soon as we receive your payment.' d='Modules.Checkpayment.Shop'}</strong></p>
 
 <p>{l s='For any questions or for further information, please contact our' d='Modules.Checkpayment.Shop'}
 	<a href="{$link->getPageLink('contact', true)|escape:'html'}">{l s='customer service department.' d='Modules.Checkpayment.Shop'}</a>.
